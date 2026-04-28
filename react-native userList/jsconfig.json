@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "jsx": "react-native",
+    "moduleResolution": "node",
+    "target": "esnext"
+  }
+}
